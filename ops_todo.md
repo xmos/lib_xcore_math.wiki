@@ -7,8 +7,6 @@ Except where otherwise stated, the ops below are intended to be vectorized.
 * arctan2
   * Compute the argument (phase angle) associated with a complex vector
 * discrete cosine transform
-* multiply-accumulate -- Real and complex multiply-accumulate operations (significantly faster than multiplying-then-accumulating, and also potentially avoids needing an intermediate buffer)
-  * Likely also want negate-multiply-accumulate (nmacc) operations to subtract instead of add
 * 16- and 32-bit matrix-vector multiplies
   * Matrix-matrix multiply as well?
 * Matrix transposition
